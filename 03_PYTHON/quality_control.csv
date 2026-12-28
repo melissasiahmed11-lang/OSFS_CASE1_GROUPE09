@@ -1,0 +1,5 @@
+source,issue,records_affected,details,action
+measurements_raw.csv,Doublons exacts,2,Deux lignes dupliquées exactes détectées.,Une occurrence conservée dans la copie nettoyée; source inchangée.
+measurements_raw.csv,Valeur manquante,1,Northbridge | IHC_NEG_02.tif | dab_area_pct.,Conservée comme manquante; aucune imputation.
+measurements_raw.csv,Valeur impossible,1,Westhaven | IHC_TRT_03.tif | dab_area_pct = 140 %.,Convertie en NaN dans la copie nettoyée; valeur brute conservée.
+Rapports des équipes,Protocoles non homogènes,3,"IHC : seuils 0–75, 0–150 et 0–120. IF : canal rouge binarisé chez Northbridge, non binarisé chez Westhaven et Groupe 09. Viabilité : aire minimale 200 contre 1000 px².",Comparaisons descriptives; limites méthodologiques explicitées.
