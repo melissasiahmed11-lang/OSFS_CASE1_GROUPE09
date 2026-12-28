@@ -1,0 +1,8 @@
+| Condition | 01 | 02 | 03 | Moyenne (%) |
+|---|---|---|---|---|
+| Negative | 0.00 | 0.00 | 0.00 | 0.00 |
+| Positive | 50.15 | 51.18 | 48.55 | 49.96 |
+| Treated | 18.74 | 20.69 | 24.52 | 21.32 |
+
+Méthode : Fiji, Colour Deconvolution (H DAB), canal Colour_2, seuil 0-120, image entière.
+Test : IHC_POS_01 = 50.15 % (seuil 120) et 55.55 % (seuil 150).
