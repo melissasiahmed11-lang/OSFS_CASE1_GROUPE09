@@ -1,0 +1,10 @@
+lab,condition,count,mean,std
+Groupe09,Negative,1,1.578399,
+Groupe09,Positive,1,64.044999,
+Groupe09,Treated,1,28.813156,
+Northbridge,Negative,1,0.0,
+Northbridge,Positive,1,135.573,
+Northbridge,Treated,1,42.1931,
+Westhaven,Negative,1,1.5784,
+Westhaven,Positive,1,64.045,
+Westhaven,Treated,1,28.8132,
